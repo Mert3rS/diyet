@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # Verified official multi-platform Node 24 image, pinned for reproducible builds.
-FROM node:24-bookworm-slim@sha256:dc26ae92c9fb15cf6b1d63e20f0944b2efe0f115b20e00be48fb23fceb061c54 AS base
+FROM node:25-bookworm-slim@sha256:81db02c4b671288a03915da9534dbd54f96d0e7c24d80ccc54f5b36b2e684370 AS base
 WORKDIR /app
 ENV NEXT_TELEMETRY_DISABLED=1
 
